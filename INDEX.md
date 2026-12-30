@@ -14,9 +14,11 @@ Read the vision first, then the scope, then the canonical rules.
 
 [CANONICAL_INDEX.md](CANONICAL_INDEX.md)
 
-## vNext architecture and testing (working drafts — 2026-11-09)
+## vNext architecture and testing (engineering preview — 2026-12-30)
 
-This is the newer, structured research proposal. It is **not** a canonical release.
+[Versioned preview release record](RELEASES/v1.1.0-preview.1.md)
+
+This is the November 9 structured engineering proposal, preserved as a versioned preview for inspection. It is **not** a canonical release. Current program: SI Foundations; historical Liberty source-line is retained.
 
 1. [Layered rights / authority / service / assurance / recovery architecture](DRAFTS/2026-11-09_Liberty_Continuum_Architecture_vNext.md)
 2. [Competency questions, positive and negative controls, evidence plan](DRAFTS/2026-11-09_Liberty_Competency_and_Falsification_Tests.md)

@@ -2,7 +2,13 @@
 
 All notable changes to this repository are documented here.
 
-## Unreleased — vNext architecture working draft (2026-11-09)
+## v1.1.0-preview.1 — engineering pre-release (2026-12-30)
+- Versioned the November 9 engineering proposal as a non-canonical preview.
+- Aligned navigation and program affiliation to SI Foundations while preserving historical source-line and release records.
+- Reran the 20 synthetic checks successfully; full pilot evaluation and author review of unresolved design decisions remain pending.
+- See [release record](RELEASES/v1.1.0-preview.1.md) for scope and evidence.
+
+## vNext architecture working draft (2026-11-09)
 - Proposed layered rights / authority / service / assurance / recovery model.
 - Added decision classes C0–C4, consequential-decision lifecycle, tripwire states, and recovery conditions.
 - Added competency questions and negative controls; evidence and thresholds remain pending for any real pilot.
@@ -12,7 +18,10 @@ All notable changes to this repository are documented here.
 - Expanded the previously placeholder definition of Governance as Infrastructure.
 - Indexed all new work as **draft**, leaving historical releases and canonical tags unchanged.
 
-## v0.1
+## v0.2 — draft provenance snapshot (2026-04-08)
+- Preserved the April draft for provenance; concepts still subject to tightening.
+
+## v0.1 (published Git tag: v1.0)
 ### Added
 - VISION.md
 - SCOPE.md

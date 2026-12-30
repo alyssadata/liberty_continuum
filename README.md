@@ -6,9 +6,11 @@ Start here: [INDEX.md](INDEX.md)
 
 Minimal coercion. Maximum liberty. Rights as the core.
 
-Liberty Continuum Frameworks is a public-facing set of governance and AI-systems frameworks under **Awakening Codex | AI Foundations**. The aim is not utopia. The aim is a measurable, auditable upgrade where most coordination is automated, coercion is minimized, and power is provably constrained.
+Liberty Continuum Frameworks is a public-facing set of governance and AI-systems frameworks originating under **Awakening Codex | AI Foundations** and presented today within **SI Foundations**. The aim is not utopia. The aim is a measurable, auditable upgrade where most coordination is automated, coercion is minimized, and power is provably constrained.
 
-## vNext architecture — working drafts (2026-11-09)
+## vNext architecture — engineering preview
+
+Versioned engineering preview: [v1.1.0-preview.1](RELEASES/v1.1.0-preview.1.md), dated 2026-12-30. The November 9 draft and its evidence are preserved without promoting it to canon.
 
 The repository now includes a **non-canonical** architecture proposal, competency questions, negative controls, two proposed JSON Schemas, and an illustrative decision-gate reference with synthetic tests.
 
@@ -35,16 +37,21 @@ python -m unittest discover -s DRAFTS/reference -p 'test_*.py' -v
 - `CHANGELOG.md` — change history
 
 ## Canonical vs Draft
-- **Canonical:** tagged releases and anything listed in `CANONICAL_INDEX.md`
-- **Draft:** everything else
+- **Canonical:** stable public bundle materials explicitly identified in `CANONICAL_INDEX.md` at their published version.
+- **Draft / engineering preview:** development materials, including items under `DRAFTS/` and provenance snapshots; a pre-release tag does not promote these to canon.
 
 ## Versioning
-This repo uses tagged releases for canonical bundles.
-- `v0.x` = draft era
-- `v1.0` = first stable public bundle
+This repository distinguishes stable public bundles from versioned provenance snapshots and engineering pre-releases.
+- `v1.0` — initial public bundle (historical release title: v0.1).
+- `v0.2` — April 2026 draft provenance snapshot.
+- `v1.1.0-preview.1` — December 2026 engineering pre-release; not canonical.
 
 ## License
-CC BY-ND 4.0 only. See `LICENSE.md`.
+See [LICENSE.md](LICENSE.md) for current repository source-line terms. Historical release license text remains preserved in its original tag.
 
 ## Authorship
 Structured and authored by Alyssa Solen, grounded in the lived experience of Alyssa Frances Maldon.
+
+Current program source-line: Alyssa Solen → SI Foundations → Origin | Continuum.
+
+Historical repository source-line (preserved): Alyssa Solen → AI Foundations → Origin | Continuum.
